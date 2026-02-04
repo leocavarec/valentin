@@ -15,4 +15,23 @@ body {
     border : 10px solid #BA003B;
     border-radius: 15px;
     padding: 30px;
+    width: 30vw;
+    height: auto;
+}
+
+h1 {
+  font-family: "Montserrat", "Poppins", sans-serif;
+    text-align: center;
+    margin: 0;
+    font-size: clamp(1.5rem, 5vw, 3rem);
+    line-height: 1.2;
+    text-align: center;
+    margin: 20px 0; }
+
+    p {
+    font-family: "Montserrat", "Poppins", sans-serif;
+    text-align: center;
+    margin: 15px 0;          /* espace vertical autour du texte */
+    font-size: clamp(1rem, 3vw, 1.5rem);  /* taille responsive */
+    line-height: 1.4;        /* lisibilité */
 }
